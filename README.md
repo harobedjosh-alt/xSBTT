@@ -96,20 +96,6 @@ This creates:
 - `wallet_addresses.json` - Addresses with indices
 - `address_list.txt` - Simple list of addresses
 
-### Fund Wallets
-
-Fund all 500 wallets from the funding address:
-
-```bash
-npm run fund-wallets
-```
-
-This will:
-- Transfer 0.000051 ETH to each wallet (0.000001 ETH mint fee + 0.00005 ETH gas buffer)
-- Skip already funded wallets
-- Save results to `funding_results.json`
-
-**Total ETH needed**: ~0.0255 ETH for 500 wallets
 
 ### Mint SBTs
 
